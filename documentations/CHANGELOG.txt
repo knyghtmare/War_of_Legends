@@ -12,7 +12,7 @@ version 1.2.7.90.1
         --> Infantryman: -1 melee damage, +2 HP, -1 cost, -2 XP
     --> Dark Legion
         --> Legion Crusher: +10% blade and +10% impact RES. +2 cost
-        --> Legion Soldir: -1 melee damage, +2 HP, -1 cost, -2 XP
+        --> Legion Soldier: -1 melee damage, +2 HP, -1 cost, -2 XP
 
 version 1.2.7.89
 --> Units:
